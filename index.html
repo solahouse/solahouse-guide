@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>솔라하우스 SOLA HOUSE | 고려대역 5분 거리 서울 숙소 가이드</title>
+<meta name="description" content="고려대역에서 도보 5분, 침실 3개·거실·주방·욕실을 갖춘 따뜻한 우드톤 프라이빗 숙소. 한국어, English, 中文(简体/繁體), 日本語 안내.">
+<meta name="theme-color" content="#c96b4b">
+<link rel="icon" href="assets/favicon.avif" type="image/avif">
+<link rel="preload" as="image" href="assets/hero-main.jpg">
+<link rel="stylesheet" href="styles.css">
+<script src="links.js" defer></script>
+<script src="content.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#welcome" data-slot="ui.skip"></a>
+
+<header class="site-header" id="siteHeader">
+  <a class="site-logo" href="#top"><strong>SOLA HOUSE</strong><span>JEGI · SEOUL</span></a>
+    <nav class="site-nav" aria-label="Menu">
+    <a href="#welcome" data-slot="ui.navWelcome"></a>
+    <a href="#facilities" data-slot="ui.navFacilities"></a>
+    <a href="#arrival" data-slot="ui.navArrival"></a>
+    <a href="#food" data-slot="ui.navFood"></a>
+    <a href="#attractions" data-slot="ui.navAttractions"></a>
+    <a href="#manual" data-slot="ui.navManual"></a>
+    <a href="#rules" data-slot="ui.navRules"></a>
+    <a href="#practical" data-slot="ui.navPractical"></a>
+  </nav>
+  <div class="header-lang" id="headerLang" aria-label="Language"></div>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <div class="hero__body">
+        <p class="eyebrow" data-slot="hero.eyebrow"></p>
+        <h1 data-slot="hero.title"></h1>
+        <p class="hero__copy" data-slot="hero.copy"></p>
+        <div class="hero__actions"><a class="btn btn--primary" href="#welcome" data-slot="hero.cta"></a></div>
+        <div class="hero__maps" data-slot="hero.maps"></div>
+        <p class="hero__helper" data-slot="hero.helper"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section intro" id="welcome">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="welcome.eyebrow"></p>
+      <h2 data-slot="welcome.title"></h2>
+      <p class="lead" data-slot="welcome.body"></p>
+      <div class="feature-grid" data-slot="welcome.features"></div>
+      <div class="highlight-grid" data-slot="welcome.highlights"></div>
+      <p class="quote" data-slot="welcome.closing"></p>
+    </div>
+  </section>
+
+  <section class="section languages" id="languages">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="languages.eyebrow"></p>
+      <h2 data-slot="languages.title"></h2>
+      <p class="lead" data-slot="languages.copy"></p>
+      <div class="tabs tabs--full" data-tabs="top" aria-label="Language"></div>
+      <div class="language-grid" id="languageGrid"></div>
+      <div class="stay-note"><div><p>SOLA HOUSE · JEGI</p><span data-slot="languages.note"></span></div></div>
+    </div>
+  </section>
+
+  <section class="section facilities" id="facilities">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="facilities.eyebrow"></p>
+      <h2 data-slot="facilities.title"></h2>
+      <p class="lead" data-slot="facilities.copy"></p>
+      <div class="space-grid" data-slot="facilities.spaces"></div>
+      <div class="accordion" data-slot="facilities.groups"></div>
+      <div class="notice"><span>i</span><p data-slot="facilities.caution"></p></div>
+      <p class="section-note" data-slot="facilities.note"></p>
+    </div>
+  </section>
+
+  <section class="section gallery" id="gallery">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="gallery.eyebrow"></p>
+      <h2 data-slot="gallery.title"></h2>
+      <p class="lead" data-slot="gallery.copy"></p>
+      <figure class="floorplan-card">
+        <button type="button" class="photo floorplan-card__photo" data-photo="assets/floorplan.png" data-slot-aria="manual.floorplanTitle">
+          <img src="assets/floorplan.png" alt="" data-slot-alt="manual.floorplanAlt" loading="lazy">
+        </button>
+        <figcaption>
+          <p class="eyebrow eyebrow--dark" data-slot="manual.floorplanEyebrow"></p>
+          <h3 data-slot="manual.floorplanTitle"></h3>
+          <p data-slot="manual.floorplanCopy"></p>
+        </figcaption>
+      </figure>
+      <div class="photo-grid" id="photoGrid"></div>
+      <p class="section-note" data-slot="gallery.hint"></p>
+    </div>
+  </section>
+
+  <section class="section arrival" id="arrival">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="arrival.eyebrow"></p>
+      <h2 data-slot="arrival.title"></h2>
+      <p class="lead" data-slot="arrival.copy"></p>
+      <div class="transport-grid" data-slot="arrival.cards"></div>
+      <div class="address-bar">
+        <div><p class="eyebrow eyebrow--dark" data-slot="arrival.addressLabel"></p><strong data-slot="arrival.addressKo"></strong><span data-slot="arrival.addressEn"></span></div>
+        <div class="address-bar__maps" data-slot="arrival.maps"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section food" id="food">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="food.eyebrow"></p>
+      <div class="title-row"><h2 data-slot="food.title"></h2><span class="count-pill" data-slot="food.count"></span></div>
+      <p class="lead" data-slot="food.copy"></p>
+      <div class="quick-index" data-slot="food.index"></div>
+      <div class="card-grid" data-slot="food.cards"></div>
+    </div>
+  </section>
+
+  <section class="section attractions" id="attractions">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="attractions.eyebrow"></p>
+      <div class="title-row"><h2 data-slot="attractions.title"></h2><span class="count-pill" data-slot="attractions.count"></span></div>
+      <p class="lead" data-slot="attractions.copy"></p>
+      <div class="quick-index" data-slot="attractions.index"></div>
+      <div class="attraction-groups" data-slot="attractions.groups"></div>
+      <p class="section-note" data-slot="attractions.note"></p>
+    </div>
+  </section>
+
+  <section class="section manual-section" id="manual">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="manual.eyebrow"></p>
+      <h2 data-slot="manual.title"></h2>
+      <p class="lead" data-slot="manual.copy"></p>
+      <div class="tabs" data-tabs="manual" aria-label="Language"></div>
+      <div class="manual-grid" data-slot="manual.cards"></div>
+    </div>
+  </section>
+
+  <section class="section rules-section" id="rules">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="rules.eyebrow"></p>
+      <h2 data-slot="rules.title"></h2>
+      <p class="lead" data-slot="rules.copy"></p>
+      <div class="tabs" data-tabs="rules" aria-label="Language"></div>
+      <div class="rules-top">
+        <article class="rules-card"><p data-slot="rules.checkinLabel"></p><strong data-slot="rules.checkin"></strong></article>
+        <article class="rules-card"><p data-slot="rules.checkoutLabel"></p><strong data-slot="rules.checkout"></strong></article>
+        <article class="rules-card rules-card--wifi"><p data-slot="rules.wifiLabel"></p><strong data-slot="rules.wifi"></strong></article>
+      </div>
+      <div class="rules-grid">
+        <article class="rules-panel">
+          <h3 data-slot="rules.rulesTitle"></h3>
+          <ul class="rule-list" data-slot="rules.rulesList"></ul>
+        </article>
+        <article class="rules-panel">
+          <h3 data-slot="rules.checkoutTitle"></h3>
+          <ul class="checkout-list" data-slot="rules.checkoutList"></ul>
+          <div class="rules-emergency">
+            <span data-slot="rules.emergencyPolice"></span>
+            <span data-slot="rules.emergencyFire"></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section practical" id="practical">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark" data-slot="practical.eyebrow"></p>
+      <h2 data-slot="practical.title"></h2>
+      <p class="lead" data-slot="practical.copy"></p>
+      <div class="accordion" data-slot="practical.items"></div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--dark">SOLA HOUSE · SEOUL</p>
+      <h2 data-slot="footer.name"></h2>
+      <p data-slot="footer.copy"></p>
+    </div>
+  </section>
+</main>
+
+<button class="lightbox" id="lightbox" type="button" hidden aria-label="Close image">
+  <span class="lightbox__close" id="lightboxClose" data-slot="ui.close"></span>
+  <img id="lightboxImage" src="" alt="">
+</button>
+
+</body>
+</html>
